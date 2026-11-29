@@ -1,5 +1,5 @@
 streamlit
-pandas
+pandas<3   # pandas 3 a supprimé Styler.applymap, utilisé dans notebooks/dashboard.py
 numpy
 matplotlib
 seaborn
