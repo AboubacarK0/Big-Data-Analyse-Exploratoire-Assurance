@@ -1,6 +1,6 @@
 # Big Data — Analyse exploratoire appliquée à l'assurance
 
-**[▶ Ouvrir le dashboard Streamlit en ligne](https://projet-n1-big-data-analyse-exploratoire-assurance-st.streamlit.app/)**
+**[▶ Ouvrir le dashboard Streamlit en ligne](https://projet-n1-big-data-analyse-exploratoire-assurance-st.streamlit.app/)**  ·  **[📑 Présentation du projet (PowerPoint)](docs/Presentation_Assistance_Duree_Traitement.pptx)**
 
 ## Présentation
 
@@ -120,6 +120,7 @@ Les notebooks se lisent dans l'ordre (`traitement_de_donnees`, `Econometrie`, `M
 ```text
 .
 ├── data/                  # Données sources et bases préparées
+├── docs/                  # Présentation PowerPoint du projet
 ├── images/                # Captures d'écran du dashboard
 ├── notebooks/
 │   ├── traitement_de_donnees.ipynb
